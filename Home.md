@@ -1,4 +1,4 @@
-## Solution implemented in java for the two egg problem
+## Egg Dropping Dynamic Programming
 
 https://datagenetics.com/blog/july22012/index.html.
 
